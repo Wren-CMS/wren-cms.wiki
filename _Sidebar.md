@@ -1,5 +1,5 @@
 **Start here**
-[[Home]]
+* [[Home]]
 * [[Getting Wren]]
 * [[Installation]]
 
