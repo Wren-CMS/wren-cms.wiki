@@ -30,7 +30,8 @@ also has its own (see [[Comments]]).
 form. It requires the `.htaccess` file from the download on an Apache host
 with mod_rewrite — turn it off again if links start returning 404s.
 
-Below the settings, **Change password** does what it says, requiring your
-current password first. There is no self-service reset (Wren sends no email),
+Below the settings sit two security panels. **Change password** does what it
+says, requiring your current password first. **Two-factor authentication**
+adds a six-digit code to signing in — see [[Two-Factor Authentication]]. There is no self-service reset (Wren sends no email),
 so keep the password somewhere safe; recovery is covered in
 [[Troubleshooting]].

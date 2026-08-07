@@ -9,7 +9,9 @@ an `active` class your theme can style.
 
 The **Links** tab creates menu entries that point anywhere — another site, a
 document, a mailto address. A link has a label, a URL, a position, and a
-"Shown in menu" tick. Bare domains are normalised to `https://` automatically.
+"Shown in menu" tick. Bare domains are normalised to `https://` automatically, and an **Open in a
+new tab** tick makes a link open in a new browser tab (useful for links off
+your site; internal pages are politer left in the same tab).
 Every link's slug also works as a short URL on your own site: a link named
 Download pointing at your latest release means `yoursite.com/download`
 redirects there.

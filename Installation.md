@@ -22,9 +22,10 @@ Three things worth doing in the first sitting. First, turn on HTTPS if your
 host has not already (most offer free certificates under an "SSL/TLS" menu),
 and always sign in to the admin over https. Second, if you uploaded
 `.htaccess`, go to **Settings** and tick **Pretty URLs** so every link uses the
-clean `/article-name` form. Third, confirm your database is shielded: visiting
-`yourdomain.com/wren.db` should give "Forbidden" or a 404, never a download —
-the `.htaccess` handles this.
+clean `/article-name` form. Third, confirm your database is shielded: visiting `yourdomain.com/wren.db`
+should give "Forbidden" or a 404, never a download — the `.htaccess` handles
+this. If the site matters to you, also consider switching on
+[[Two-Factor Authentication]] while you are in Settings.
 
 ## The admin area
 
