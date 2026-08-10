@@ -42,6 +42,54 @@ land; omit it and they are injected automatically.
 </html>
 ```
 
+
+## Using a logo image instead of the site title
+
+Most themes print the site name as text. To show a logo instead, upload the
+image in the admin's **Media** tab, then swap the tag for an `<img>` in your
+`theme.html`. Where the theme has something like this:
+
+```html
+<a href="{{home_url}}">{{site_title}}</a>
+```
+
+use this instead:
+
+```html
+<a class="logo" href="{{home_url}}">
+  <img src="/media/logo.png" alt="{{site_title}}">
+</a>
+```
+
+Two details make that line worth copying exactly. Keeping the link to
+`{{home_url}}` preserves the convention that clicking the logo goes home. And
+putting `{{site_title}}` in the `alt` attribute means screen readers and search
+engines still get your site's name — Wren substitutes tags anywhere in the
+file, including inside attributes — so you lose nothing by replacing the text.
+
+Then size it with CSS rather than in the image tag, so it stays sharp on
+high-resolution screens:
+
+```html
+<style>
+.logo img { display: block; height: 48px; width: auto; }
+@media (max-width: 640px) { .logo img { height: 36px; } }
+</style>
+```
+
+Upload the image at roughly twice the height you intend to display — a logo
+shown at 48px looks best from a file around 96px tall — and the browser will
+scale it down crisply on retina displays.
+
+**Keep `{{page_title}}` in the `<head>`.** That tag fills the browser tab and
+search results, and has nothing to do with the visible header; removing the
+visible site name does not remove the need for it.
+
+If your logo is an SVG, you can skip the upload entirely and paste the SVG code
+straight into `theme.html` where the title was. It costs no extra request, scales
+perfectly at any size, and can be recoloured in CSS — though the file gets
+longer and harder to skim, which is the trade-off.
+
 ## Classes Wren gives you to style
 
 Content arrives marked up with stable classes. Articles and pages use
