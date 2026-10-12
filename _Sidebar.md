@@ -2,6 +2,7 @@
 * [[Home]]
 * [[Getting Wren]]
 * [[Installation]]
+* [[Starter Packs]]
 
 **Using Wren**
 * [[Writing Content]]

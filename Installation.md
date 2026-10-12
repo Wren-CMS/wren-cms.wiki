@@ -14,6 +14,10 @@ shows a one-minute form asking for a site title, an optional tagline, an admin
 username, and a password of at least eight characters. Submitting it signs you
 in and seeds a first "Hello, world" article you can edit or delete.
 
+If you uploaded a `packs` folder of starter packs alongside `index.php`, setup
+then takes you to the Starter packs screen so you can begin from a ready-made
+site. Skip it to start blank. See [[Starter Packs]].
+
 That is the whole installation. Your site is live.
 
 ## After installing

@@ -4,7 +4,7 @@ A Wren theme is **one HTML file** named `theme.html` placed beside
 `index.php`. Delete the file and the built-in theme returns — that is the
 entire risk model of experimenting.
 
-## The nine tags
+## The tags
 
 Write plain HTML and CSS, and place these where you want things to appear:
 
@@ -15,6 +15,23 @@ Write plain HTML and CSS, and place these where you want things to appear:
 That is the whole template language. No PHP in the theme, no build step.
 Optionally add `{{seo_head}}` inside `<head>` to control where the SEO tags
 land; omit it and they are injected automatically.
+
+### Page addresses and business details
+
+Since 1.7.0, two more kinds of tag are available:
+
+- `{{url:privacy}}` gives the address of the page with that slug, written
+  correctly whether Pretty URLs are on or off. Use it for footer links such as
+  a privacy notice or contact page.
+- `[[phone]]`, `[[email]]` and similar show a **business detail** from
+  Settings. These exist once a [[starter pack|Starter Packs]] has been
+  installed; `[[phone_link]]` gives the phone number without spaces, ready for
+  a `tel:` link. A tag with no matching detail shows nothing.
+
+```html
+<a href="tel:[[phone_link]]">[[phone]]</a>
+<a href="{{url:privacy}}">Privacy notice</a>
+```
 
 ## A complete minimal theme
 

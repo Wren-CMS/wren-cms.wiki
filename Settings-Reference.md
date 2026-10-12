@@ -20,6 +20,12 @@ position 0 (right after Home).
 
 **Articles per page** sets listing length before pagination appears.
 
+**Business details** appear only after a starter pack has been installed:
+the business name, phone number, email and so on that you entered when
+installing. Themes show them with tags such as `[[phone]]` (see [[Theming]]),
+so changing a detail here updates the header and footer on every page. Text
+inside pages and articles was written at install time, so edit that directly.
+
 **Allow comments on articles** is the site-wide comments switch; each post
 also has its own (see [[Comments]]).
 
@@ -30,7 +36,10 @@ also has its own (see [[Comments]]).
 form. It requires the `.htaccess` file from the download on an Apache host
 with mod_rewrite — turn it off again if links start returning 404s.
 
-Below the settings sit two security panels. **Change password** does what it
+Below the settings, **Starter packs** links to the packs screen, where you can
+install a ready-made design and content (see [[Starter Packs]]).
+
+Then come two security panels. **Change password** does what it
 says, requiring your current password first. **Two-factor authentication**
 adds a six-digit code to signing in — see [[Two-Factor Authentication]]. There is no self-service reset (Wren sends no email),
 so keep the password somewhere safe; recovery is covered in
