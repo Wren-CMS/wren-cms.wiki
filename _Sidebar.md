@@ -20,3 +20,6 @@
 **Keeping it running**
 * [[Upgrading and Backups]]
 * [[Troubleshooting]]
+
+**Wren Shop
+* [[Adding a Wren Shop]]
