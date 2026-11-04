@@ -21,5 +21,5 @@
 * [[Upgrading and Backups]]
 * [[Troubleshooting]]
 
-**Wren Shop
+**Wren Shop - Installation & Setup**
 * [[Adding a Shop]]
