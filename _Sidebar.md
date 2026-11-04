@@ -22,4 +22,4 @@
 * [[Troubleshooting]]
 
 **Wren Shop
-* [[Adding a Wren Shop]]
+* [[Adding a Shop]]
