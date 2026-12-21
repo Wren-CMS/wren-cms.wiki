@@ -5,9 +5,26 @@ applying the `.htaccess` rewrite (mod_rewrite off, or a non-Apache server).
 Untick Pretty URLs in Settings — links fall back to the `/?q=` form, which
 works everywhere — and ask your host about mod_rewrite.
 
+**Every page except the homepage gives a 404 after moving the site.** The
+`.htaccess` file didn't come with it; it starts with a dot, so some FTP
+programs and file managers hide it. Upload it again from the release zip.
+
+**Search engines still show the old address after moving the site.** Sign in
+to the admin at the new address and press the button in the notice to use it
+as the **Site address** (see [[Upgrading and Backups]]).
+
 **"This form has expired" when saving or logging in.** Your session cookie
 went missing — usually a very long-idle tab or blocked cookies. Reload the
 page (a fresh form token comes with it) and try again.
+
+**An SVG upload is refused.** The message says why: Wren refuses SVGs that
+contain scripts, event handlers, embedded pages or links to other files (see
+[[Images and Media]]). Export it again as a plain drawing, or upload a PNG.
+
+**The Articles or Blog link has gone from the menu.** Since 1.16.0 the article
+list is a page. Upgrading makes that page for you on sites that needed one;
+if it's missing, make a page, tick **Show the article list on this page** and
+publish it (see [[Writing Content]]).
 
 **An upload is rejected as too big.** The limit is your host's PHP setting
 (`upload_max_filesize`), shown on the Media page. Many hosts let you raise it
