@@ -77,6 +77,8 @@ Tokens are filled in titles, descriptions, bodies, link URLs and settings. In bo
 
 Only these can be set: `site_title`, `tagline`, `meta_description`, `og_image`, `blog_title`, `blog_slug`, `blog_position`, `posts_per_page`, `comments`, `home_page`. `home_page` is a pack page's slug and is only applied if the installer ticks "Make the pack's home page my homepage".
 
+Since 1.16.0 the article list is shown on a page rather than set up in Settings (see [[Writing Content]]), but `blog_title`, `blog_slug` and `blog_position` still work in packs, old and new. When the pack's homepage is used and the site has no page showing the article list yet, Wren makes one from them: a page with that title, address and menu position, with **Show the article list on this page** ticked. Leave all three out for a site with no articles link in its menu.
+
 ### Pages, links and articles
 
 ```json
