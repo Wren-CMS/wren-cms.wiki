@@ -12,9 +12,19 @@ Write plain HTML and CSS, and place these where you want things to appear:
 `{{menu}}` `{{content}}` `{{home_url}}` `{{rss_url}}` `{{year}}`
 `{{generator}}`
 
-That is the whole template language. No PHP in the theme, no build step.
+That is the core of the template language. No PHP in the theme, no build step.
 Optionally add `{{seo_head}}` inside `<head>` to control where the SEO tags
 land; omit it and they are injected automatically.
+
+A few more tags are there when you want them:
+
+- `{{logo}}` shows the **Logo** from Settings as an image (with the site title
+  as its alt text), or nothing if no logo is set.
+- `{{brand}}` shows the logo if there is one, otherwise the site title as
+  text. It's the easiest way to support both: the built-in theme uses
+  `<a href="{{home_url}}">{{brand}}</a>`.
+- `{{author}}` gives the author's name on an article page, and nothing
+  elsewhere.
 
 ### Page addresses and business details
 
@@ -62,9 +72,14 @@ Since 1.7.0, two more kinds of tag are available:
 
 ## Using a logo image instead of the site title
 
-Most themes print the site name as text. To show a logo instead, upload the
-image in the admin's **Media** tab, then swap the tag for an `<img>` in your
-`theme.html`. Where the theme has something like this:
+Since 1.13.0 the simplest way is to upload a **Logo** in Settings and use
+`{{brand}}` (or `{{logo}}`) where your theme shows the site title. Wren gives
+the image the class `site-logo`, so size it in CSS with `.site-logo`. The
+built-in theme does this already.
+
+If you'd rather control the markup yourself, upload the image in the admin's
+**Media** tab, then swap the tag for an `<img>` in your `theme.html`. Where
+the theme has something like this:
 
 ```html
 <a href="{{home_url}}">{{site_title}}</a>
@@ -111,7 +126,12 @@ longer and harder to skim, which is the trade-off.
 
 Content arrives marked up with stable classes. Articles and pages use
 `post-title`, `post-meta`, `post-body`, `more` (the read-on link), and
-`pagination`. The menu marks the current item with `active`; submenu parents
+`pagination`. Inside `post-meta`, the author is `post-author`. In article
+lists, a pinned article's `<article>` has the class `pinned`, and the text of
+a page that shows the article list is in `<article class="list-intro">`
+above it. The older and newer links at the foot of an article are a
+`<nav class="post-nav">` holding `a.prev` (older) and `a.next` (newer), each
+with a `<small>` label. The logo from Settings is `img.site-logo`. The menu marks the current item with `active`; submenu parents
 are wrapped in `menu-sub` (plus `active-branch` when the current page is
 inside), dropdowns are `menu-drop`, and heading-only labels are `menu-label` —
 override those three to restyle dropdowns. Comments use `comments`, `comment`,
